@@ -178,7 +178,7 @@ body{
 }
 .remember_hint { margin-top: 4px; color: #475569; font-size: .8rem; line-height: 1.6; }
 
-/* Account recovery matches the admin flow and resident login theme. */
+
 .password_reset { margin-top:16px; color:#193858; font-size:14px; }
 .password_reset summary { cursor:pointer; font-weight:600; width:fit-content; margin:auto; }
 .password_reset form { margin-top:12px; padding:16px; border:1px solid #d7e2ef; border-radius:12px; background:#f7f9fc; }
